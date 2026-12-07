@@ -1,0 +1,6 @@
+[project]
+name = "ai-learning-lab"
+version = "0.1.0"
+description = "Step-by-step AI learning lab: Track A (App Engineering) + Track B (Core & C++ Inference)"
+requires-python = ">=3.11"
+dependencies = []
