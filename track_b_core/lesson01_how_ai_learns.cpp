@@ -14,7 +14,7 @@ int main() {
     double w = 0.5;
 
     // 学习率（Learning Rate）：每次纠错迈多大的步子
-    double lr = 0.05;
+    double lr = 0.2;
 
     for (int step = 1; step <= 10; ++step) {
         // 【前向传播 Forward】：用当前猜的 w 算一个预测值
